@@ -2,16 +2,6 @@
 
 ### AI/ML Engineer | Generative AI | AI Security | Full-Stack Developer
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Applications;Exploring+Generative+AI+%26+LLMs;AI+Security+%7C+Machine+Learning;Turning+Ideas+Into+Real+Projects" alt="Typing animation"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=syamchowdary47&label=Profile%20Views&color=70A5FD&style=for-the-badge" alt="Profile views"/>
-</p>
-
----
-
 ## 🚀 About Me
 
 I'm an Artificial Intelligence and Machine Learning graduate passionate about developing intelligent applications, solving real-world problems and exploring emerging technologies.
