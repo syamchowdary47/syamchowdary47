@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- Header Banner (GitSkins-inspired dark aesthetic) -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=175&color=0:0d1117,50:111b2e,100:0d1117&text=SYAM%20SAI%20KRISHNA%20GALI&fontSize=38&fontColor=e6edf3&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Hybrid%20Security%20Systems%20%E2%80%A2%20Computer%20Vision&descSize=16&descColor=58a6ff&descAlignY=60&stroke=30363d&strokeWidth=1" alt="Syam Sai Krishna Gali Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=175&color=0:0d1117,50:111b2e,100:0d1117&text=SYAM%20SAI%20KRISHNA%20GALI&fontSize=38&fontColor=e6edf3&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20AI%20Security%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Full-Stack%20AI&descSize=16&descColor=58a6ff&descAlignY=60&stroke=30363d&strokeWidth=1" alt="Syam Sai Krishna Gali Header" />
 
 <a href="https://github.com/syamchowdary47">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Deterministic+Rules+%2B+ML+%2B+LLMs+%E2%80%94+no+wrapper+demos.;Building+auditable+SOC+detection%2C+code-review+%26+CV+pipelines.;B.Tech+AI+%26+ML+'26+%7C+2x+AI%2FML+Intern+%7C+Guntur%2C+India" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Deterministic+Rules+%2B+ML+%2B+LLMs+%E2%80%94+no+wrapper+demos.;AI+threat+detection%2C+code+review%2C+vehicle+inspection+%26+CRM+systems.;B.Tech+AI+%26+ML+'26+%7C+2x+AI%2FML+Intern+%7C+Guntur%2C+India" alt="Typing headline" />
 </a>
 
 <br/>
@@ -35,21 +35,21 @@
 
 Most AI projects stop at a prompt wrapper. I build **measurable, auditable systems** where deterministic engineering catches what models miss:
 
-- **Security Systems That Explain Themselves** — hybrid detection combining sliding-window rules, supervised ML (`Random Forest`, `XGBoost`), unsupervised anomaly models (`Isolation Forest`, `PyTorch Autoencoder`), and `TreeSHAP` rationale over live Zeek/Suricata telemetry.
-- **Static + LLM Verification Pipelines** — deterministic AST complexity/OWASP/secret scanning paired with Gemini semantic review, unified diff patches, and `SARIF v2.1.0` CI output.
-- **End-to-End Full-Stack Products** — async FastAPI / Next.js 14 apps backed by Alembic/SQL migrations, RBAC, audit trails, PDF reporting, and real automated test suites (not screenshots).
+- **AI Cybersecurity & SOC Platforms** — hybrid detection combining sliding-window rules, supervised ML (`Random Forest`, `XGBoost`), unsupervised anomaly models (`Isolation Forest`, `PyTorch Autoencoder`), and `TreeSHAP` explanations over Zeek/Suricata telemetry.
+- **Automated Code Review & Security Scanners** — deterministic AST complexity/OWASP/secret scanning paired with Gemini semantic review, unified diff patches, and `SARIF v2.1.0` CI reporting.
+- **End-to-End Full-Stack AI Products** — async FastAPI and Next.js 14 systems backed by database migrations, RBAC, audit trails, PDF reporting, and real automated test suites (not screenshots).
 
 ---
 
-### Selected Systems & Proof
+### Selected Projects & Proof
 
-| System | What It Solves | Core Stack | Verifiable Proof | Status |
+| Project | What It Does | Core Stack | Verifiable Proof | Status |
 | :--- | :--- | :--- | :--- | :---: |
-| **[Sentinel-AI](https://github.com/syamchowdary47/Sentinel-AI)** | Multi-stage SOC log normalization, MITRE ATT&CK detection, correlation & grounded RAG triage | `FastAPI` `React` `PostgreSQL` `MITRE` `RAG` | Live repo — v2 adds PyTorch Autoencoder, XGBoost, TreeSHAP & Zeek/Suricata (`26/26` tests documented, `vite build` 0 errors) | ![Live](https://img.shields.io/badge/Live-v1_Public-3fb950?style=flat-square) |
-| **CodeSentinel AI** | Hybrid code review & OWASP/secret vulnerability scanner with automated diff patches | `Python` `AST` `Gemini API` `FastAPI` `SARIF` | **`16/16` pytest passed in 1.66s**; CLI + dashboard + SARIF v2.1.0 output | ![Local](https://img.shields.io/badge/Ready-95%25_Publishing-58a6ff?style=flat-square) |
-| **Lead2Sale AI** | Multi-tenant Indian real-estate CRM with explainable 0–100 lead scoring, RAG & brochure studio | `Next.js 14` `TypeScript` `SQLite/PG` `Gemini` | `tsc --noEmit` 0 errors; `31/31` staging & `18/18` lifecycle tests documented; DPDP Act 2023 helpers | ![Staging](https://img.shields.io/badge/Staging-85%25-d29922?style=flat-square) |
-| **AutoInspect AI** | 6-view vehicle damage inspection, claim lifecycle & ReportLab PDF certificates | `FastAPI` `React 19` `OpenCV` `PyTorch` | **`20/20` backend pytest passed**; leak-free 814-image / 9,046-bbox split audited (`Faster R-CNN` training pending) | ![Training](https://img.shields.io/badge/ML_Training-Pending-8b949e?style=flat-square) |
-| **3D AI/ML Portfolio** | Interactive WebGL demos: 3D classifier hyperplane, 3D vehicle scanner & CNN flow visualizer | `Three.js` `React 19` `Vite` `Express` | Single-file `vite build` clean (0 errors) | ![Local](https://img.shields.io/badge/Ready-92%25_Publishing-58a6ff?style=flat-square) |
+| **[AI-Powered Cybersecurity Threat Detection & SOC Monitoring Platform](https://github.com/syamchowdary47/Sentinel-AI)** | Normalizes security logs, detects multi-stage attacks mapped to MITRE ATT&CK, correlates incidents & provides grounded RAG triage | `FastAPI` `React` `PostgreSQL` `PyTorch` `XGBoost` | Live repo — local v2 adds PyTorch Autoencoder, TreeSHAP & Zeek/Suricata (`26/26` tests documented, `vite build` 0 errors) | ![Live](https://img.shields.io/badge/Live-v1_Public-3fb950?style=flat-square) |
+| **Real-Time Network Flow Threat Detection & Risk Scoring Engine** | Streams network flow telemetry, runs sliding-window behavioral rules + ML anomaly detection & computes transparent 0–100 risk scores | `FastAPI` `PostgreSQL` `Redis` `React` `Docker` | Complete backend/ML/frontend architecture with WebSocket live dashboard & 5 pytest modules | ![Local](https://img.shields.io/badge/Local-82%25_Prototype-8b949e?style=flat-square) |
+| **Automated Code Review & Security Bug Detection System** | Combines deterministic Python AST analysis (complexity, secret leaks, OWASP rules) with Gemini semantic review & automated diff patches | `Python` `AST` `Gemini API` `FastAPI` `SARIF` | **`16/16` pytest passed in 1.66s**; CLI + web dashboard + SARIF v2.1.0 CI output | ![Ready](https://img.shields.io/badge/Ready-95%25_Publishing-58a6ff?style=flat-square) |
+| **AI-Powered Vehicle Damage Detection & Insurance Inspection Platform** | Guides 6-angle exterior vehicle capture, manages claim review lifecycle & generates ReportLab PDF inspection certificates | `FastAPI` `React 19` `OpenCV` `PyTorch` | **`20/20` backend pytest passed**; leak-free 814-image / 9,046-bbox split audited (`Faster R-CNN` training pending) | ![Training](https://img.shields.io/badge/ML_Training-Pending-8b949e?style=flat-square) |
+| **AI-Powered Real Estate CRM & Lead Qualification Platform** | Multi-tenant SaaS CRM with explainable 0–100 lead scoring, grounded RAG brochure chat, WhatsApp/Razorpay adapters & DPDP Act 2023 compliance | `Next.js 14` `TypeScript` `SQLite/PG` `Gemini` | `tsc --noEmit` 0 errors; `31/31` staging & `18/18` lifecycle tests documented | ![Staging](https://img.shields.io/badge/Staging-85%25-d29922?style=flat-square) |
 
 <sub>*Status labels reflect actual repo verification — no inflated claims, no placeholder metrics.*</sub>
 
