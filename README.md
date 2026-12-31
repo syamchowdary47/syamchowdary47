@@ -1,11 +1,12 @@
 <div align="center">
 
-<!-- Header Banner (GitSkins-inspired dark aesthetic) -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=175&color=0:0d1117,50:111b2e,100:0d1117&text=SYAM%20SAI%20KRISHNA%20GALI&fontSize=38&fontColor=e6edf3&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20AI%20Security%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Full-Stack%20AI&descSize=16&descColor=58a6ff&descAlignY=60&stroke=30363d&strokeWidth=1" alt="Syam Sai Krishna Gali Header" />
+<!-- Header Banner (GitSkins-inspired static dark aesthetic) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=145&color=0d1117&text=SYAM%20SAI%20KRISHNA%20GALI&fontSize=38&fontColor=e6edf3&fontAlignY=42&desc=AI%2FML%20Engineer%20%E2%80%A2%20AI%20Security%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Full-Stack%20AI&descSize=16&descColor=58a6ff&descAlignY=68&stroke=30363d&strokeWidth=1" alt="Syam Sai Krishna Gali Header" />
 
-<a href="https://github.com/syamchowdary47">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Deterministic+Rules+%2B+ML+%2B+LLMs+%E2%80%94+no+wrapper+demos.;AI+threat+detection%2C+code+review%2C+vehicle+inspection+%26+CRM+systems.;B.Tech+AI+%26+ML+'26+%7C+2x+AI%2FML+Intern+%7C+Guntur%2C+India" alt="Typing headline" />
-</a>
+<br/>
+
+<p><b>Deterministic Rules + ML + LLMs — no wrapper demos.</b><br/>
+<sub>AI threat detection, automated code review, vehicle inspection & real estate CRM systems · Guntur, India</sub></p>
 
 <br/>
 
@@ -118,6 +119,6 @@ Most AI projects stop at a prompt wrapper. I build **measurable, auditable syste
 
 <sub>Open to **AI/ML Engineer**, **Applied AI**, and **AI Security** roles · Guntur, India (Remote-friendly)</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=80&section=footer&color=0:0d1117,50:111b2e,100:0d1117" alt="Footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=24&section=footer&color=0d1117" alt="Footer" />
 
 </div>
